@@ -28,6 +28,13 @@ def label(item, i)
 end
 
 def load(file)
+  File.readlines(file).each_with_index do |line, i|
+    if line.include?("\t")
+      error(file, "line #{i + 1} contains a Tab character. Replace it with spaces " \
+                  "(the online editor cannot read files with Tabs).")
+      return nil
+    end
+  end
   YAML.safe_load_file(file)
 rescue Psych::SyntaxError
   error(file, "has a formatting error #{locate_syntax_error(file)}. " \
