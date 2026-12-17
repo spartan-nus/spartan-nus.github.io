@@ -12,7 +12,7 @@ permalink: /news/
     <div class="news-date">{{ event.date }}</div>
     <h3>{{ event.title }}</h3>
     <p>{{ event.description }}</p>
-    {% if event.link %}
+    {% if event.link and event.link != "" %}
     <a href="{{ event.link }}" class="learn-more">Learn more →</a>
     {% endif %}
   </div>
@@ -27,7 +27,7 @@ permalink: /news/
     <div class="news-date">{{ item.date }}</div>
     <h3>{{ item.title }}</h3>
     <p>{{ item.description }}</p>
-    {% if item.link %}
+    {% if item.link and item.link != "" %}
     <a href="{{ item.link }}" class="learn-more">Learn more →</a>
     {% endif %}
   </div>

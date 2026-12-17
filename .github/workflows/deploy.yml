@@ -34,6 +34,8 @@ jobs:
           ruby-version: '3.2'
           bundler-cache: true
           cache-version: 0
+      - name: Check data files
+        run: ruby .github/scripts/check-data.rb
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5

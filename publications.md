@@ -12,11 +12,11 @@ permalink: /publications/
     <span class="pub-venue">[{{ pub.venue }}]</span>
     <div class="pub-body">
       <div class="pub-title">
-        {% if pub.link %}<a href="{{ pub.link }}" target="_blank">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}
+        {% if pub.link and pub.link != "" %}<a href="{{ pub.link }}" target="_blank">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}
       </div>
       <div class="pub-authors">{{ pub.authors }}</div>
       <div class="pub-where">{{ pub.where }}</div>
-      {% if pub.note %}<div class="pub-note">{{ pub.note }}</div>{% endif %}
+      {% if pub.note and pub.note != "" %}<div class="pub-note">{{ pub.note }}</div>{% endif %}
     </div>
   </div>
 {% endfor %}

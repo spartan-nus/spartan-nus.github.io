@@ -4,9 +4,43 @@ Website for the Strategic Platform for Autonomous Resilient and Trusted Agents @
 
 Live at: https://spartan-nus.github.io
 
-## How to update the site
+## How to update the site (easy way: forms, no code)
 
-All content lives in simple text files. You can edit them directly on GitHub — no coding required.
+News, Events, Publications, Research projects and People can be edited through
+simple forms using [Pages CMS](https://app.pagescms.org).
+
+1. Go to https://app.pagescms.org and click **Sign in with GitHub**.
+2. Pick the `spartan-nus.github.io` repository.
+3. Choose what to edit in the left menu (News, Events, Publications, ...).
+4. Click **Add an entry** (or edit an existing one), fill in the form, and drag
+   entries to reorder them. Newest items go at the **top**.
+5. Click **Save**. The website updates within a minute or two.
+
+For people's photos, use the **Photo** field to upload a picture; it is stored
+in the `people/` folder automatically. Use the **Media** section to upload
+other images.
+
+**If the website didn't update:** a safety check found a problem in what was
+saved (for example a missing title, a photo that wasn't uploaded, or a link
+without `https://`). Open the repository on GitHub, click the **Actions** tab,
+open the newest run with a red ✗, and read the message under "Check data files".
+It says which file and entry to fix. GitHub also emails the person who saved.
+
+**One-time setup (done once by a repository admin):**
+- The editor needs a GitHub account with write access to this repository
+  (Settings → Collaborators → Add people).
+- The first time she signs in, Pages CMS asks to install its GitHub app on the
+  repository. Approve it for `spartan-nus/spartan-nus.github.io` (an
+  organization owner may need to approve).
+
+The forms are defined in `.pages.yml`. If you add a new field to a data file,
+add it there too so it shows up in the form.
+
+---
+
+## How to update the site (by editing files on GitHub)
+
+All content lives in simple text files. You can also edit them directly on GitHub.
 
 1. Go to the file you want to edit (see sections below)
 2. Click the pencil icon (Edit) in the top-right corner
@@ -137,6 +171,8 @@ people/            ← Photos of team members
 assets/images/     ← Other images (logos, carousel, etc.)
 
 index.md           ← About page
+.pages.yml         ← Pages CMS form definitions
+.github/scripts/check-data.rb ← Safety check run before each deploy
 news.md            ← News & Events page
 research.md        ← Upcoming Efforts page
 people.md          ← People page (template, reads from _data/people.yml)
