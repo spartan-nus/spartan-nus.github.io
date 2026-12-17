@@ -1,0 +1,222 @@
+# Pages CMS configuration — https://pagescms.org/docs/
+# Lets non-programmers edit the site through forms at https://app.pagescms.org
+# Each entry below maps a data file to a form. Field names must match the
+# keys the page templates read (news.md, people.md, publications.md, research.md).
+
+media:
+  - name: people
+    label: People photos
+    input: people
+    output: /people
+    categories: [image]
+  - name: images
+    label: Other images
+    input: assets/images
+    output: /assets/images
+
+content:
+  - name: news
+    label: News
+    type: file
+    path: _data/news.yml
+    list: true
+    description: "Shown under 'Recent News' on the News & Events page. Put the newest item first."
+    fields:
+      - name: date
+        label: Date
+        type: string
+        required: true
+        description: "Written exactly as it should appear, e.g. May 21, 2026"
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: description
+        label: Description
+        type: text
+        required: true
+      - name: link
+        label: Link (optional)
+        type: string
+        description: "Full web address starting with https://. Leave empty for no 'Learn more' link."
+
+  - name: events
+    label: Events
+    type: file
+    path: _data/events.yml
+    list: true
+    description: "Shown under 'Events' on the News & Events page. Put the newest event first."
+    fields:
+      - name: date
+        label: Date
+        type: string
+        required: true
+        description: "Written exactly as it should appear, e.g. 3 Jun 2026"
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: description
+        label: Description
+        type: text
+        required: true
+      - name: link
+        label: Link (optional)
+        type: string
+        description: "Full web address starting with https://. Leave empty for no 'Learn more' link."
+
+  - name: publications
+    label: Publications
+    type: file
+    path: _data/publications.yml
+    list: true
+    description: "Shown in this order on the Publications page. Put the newest paper first."
+    fields:
+      - name: venue
+        label: Venue tag
+        type: string
+        required: true
+        description: "Short tag shown in brackets, e.g. ICSE, NDSS, arxiv"
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: authors
+        label: Authors
+        type: string
+        required: true
+      - name: where
+        label: Published in
+        type: string
+        required: true
+        description: "e.g. ACM/IEEE International Conference on Software Engineering, 2026"
+      - name: note
+        label: Note (optional)
+        type: string
+        description: "e.g. Best Paper Award"
+      - name: link
+        label: Link (optional)
+        type: string
+
+  - name: research
+    label: Research projects
+    type: file
+    path: _data/research.yml
+    list: true
+    description: "Cards on the Research Efforts page, in this order."
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: description
+        label: Description
+        type: text
+        required: true
+      - name: link
+        label: Link
+        type: string
+        required: true
+
+  - name: people
+    label: People
+    type: file
+    path: _data/people.yml
+    description: "Upload a square-ish photo for each person. If there is no photo, fill in Initials instead."
+    fields:
+      - name: pi
+        label: Principal Investigators & Professors
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Name
+            type: string
+            required: true
+          - name: role
+            label: Role
+            type: string
+            required: true
+          - name: image
+            label: Photo
+            type: image
+            options:
+              media: people
+          - name: initials
+            label: Initials (only if no photo)
+            type: string
+          - name: homepage
+            label: Homepage
+            type: string
+      - name: collaborators
+        label: Collaborators
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Name
+            type: string
+            required: true
+          - name: role
+            label: Role
+            type: string
+            required: true
+          - name: image
+            label: Photo
+            type: image
+            options:
+              media: people
+          - name: initials
+            label: Initials (only if no photo)
+            type: string
+          - name: homepage
+            label: Homepage
+            type: string
+      - name: team
+        label: PhD Students & Postdoctoral Researchers
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Name
+            type: string
+            required: true
+          - name: role
+            label: Role
+            type: string
+            required: true
+          - name: image
+            label: Photo
+            type: image
+            options:
+              media: people
+          - name: initials
+            label: Initials (only if no photo)
+            type: string
+          - name: homepage
+            label: Homepage
+            type: string
+      - name: alumni
+        label: Graduating & Alumni
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Name
+            type: string
+            required: true
+          - name: role
+            label: Role
+            type: string
+            required: true
+          - name: image
+            label: Photo
+            type: image
+            options:
+              media: people
+          - name: initials
+            label: Initials (only if no photo)
+            type: string
+          - name: homepage
+            label: Homepage
+            type: string
