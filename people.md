@@ -14,7 +14,7 @@ permalink: /people/
 {% for person in site.data.people[section] %}
   <div class="people-card">
     {% if person.image and person.image != "" %}
-    <img src="{{ person.image }}" alt="{{ person.name }}" class="people-photo">
+    <img src="{{ person.image }}" alt="{{ person.name }}" class="people-photo" width="120" height="120" loading="lazy" decoding="async">
     {% elsif person.initials and person.initials != "" %}
     <div class="people-photo people-initials">{{ person.initials }}</div>
     {% endif %}

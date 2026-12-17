@@ -15,5 +15,5 @@ We are the Strategic Platform for Autonomous Resilient and Trusted Agents @ NUS 
 
 
 <div style="text-align: center; margin: 2rem 0;">
-  <img src="/assets/images/center_photo_2025_may.jpeg" alt="SPARTAN Team Photo" style="max-width: 100%; height: auto; border-radius: 0.5rem; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);">
+  <img src="/assets/images/center_photo_2025_may.jpeg" alt="SPARTAN Team Photo" width="1600" height="1200" loading="lazy" decoding="async" style="max-width: 100%; height: auto; border-radius: 0.5rem; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);">
 </div>
