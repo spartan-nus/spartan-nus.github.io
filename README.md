@@ -151,12 +151,13 @@ Edit `index.md`.
 
 Edit `_includes/header.html`.
 
-### Edit the homepage carousel
+### Edit the home page highlights
 
-Edit `_includes/carousel.html`. Each slide is one `<a class="carousel-slide">` block.
-Copy an existing slide to add a new one. Only the first slide uses `src=`; the
-others use `data-src=` so they load after the rest of the page. Keep slide images
-under about 1600 px wide.
+The four picture cards on the home page come from `_data/highlights.yml`
+(or **Home page highlights** in Pages CMS). Each card has a title, an optional
+second line, a picture and a link. Use wide pictures, about 800 x 450 px.
+The "Recent News" section shows the first three items of `_data/news.yml`
+automatically.
 
 Site-wide colours, fonts and spacing are in `assets/css/style.css`.
 
@@ -169,11 +170,12 @@ _data/
   events.yml        ← Events on the News & Events page
   news.yml          ← News items on the News & Events page
   research.yml      ← Research topics on the Upcoming Efforts page
+  highlights.yml    ← Picture cards on the home page
   people.yml        ← Everyone on the People page
   publications.yml  ← All publications
 
 people/            ← Photos of team members
-assets/images/     ← Other images (logos, carousel, etc.)
+assets/images/     ← Other images (logos, highlight pictures, etc.)
 
 index.md           ← About page
 .pages.yml         ← Pages CMS form definitions
@@ -188,7 +190,6 @@ agentfuture.md     ← Coding Agents of The Future page
 _includes/
   header.html      ← Navigation bar
   footer.html      ← Footer
-  carousel.html    ← Homepage carousel
 
 _layouts/
   default.html     ← Main page layout
