@@ -18,7 +18,7 @@ collaborators:
 
   - name: "Cristian Cadar"
     role: "Professor@Imperial"
-    image: "/people/cristian.png"
+    image: "/people/cristian.jpg"
     homepage: "https://www.doc.ic.ac.uk/~cristic/"
 
   - name: "Blaise Genest"
@@ -61,7 +61,7 @@ team:
 
   - name: "Haoxin Tu"
     role: "Postdoctoral Researcher - Proof Agents"
-    image: "/people/haoxin.png"
+    image: "/people/haoxin.jpg"
     homepage: "https://haoxintu.github.io/"
 
   - name: "Martin Mirchev"
@@ -87,7 +87,7 @@ team:
 alumni:
   - name: "Ruijie Meng"
     role: "Graduating PhD student → Asst Prof CISPA - Agent Testing"
-    image: "/people/ruijie.png"
+    image: "/people/ruijie.jpg"
     homepage: "https://mengrj.github.io"
 
   - name: "Ridwan Shariffdeen"
