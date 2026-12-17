@@ -4,13 +4,15 @@ title: Coding Agents of The Future
 permalink: /agentfuture/
 ---
 
-<h1 style="text-align: center; margin-bottom: 0.5rem;">Agentic AI based Software of the future: from Scale to Trust</h1>
-<p style="text-align: center; font-size: 1.125rem; color: #555; margin-bottom: 3rem;">NRF Investigator funded by the National Research Foundation, Singapore (2026-31)</p>
-
-<div style="text-align: center; margin: 2rem 0;">
-  <img src="/assets/images/agent_workflow_diagram.png" alt="Agent Future Workflow" width="1600" height="802" loading="lazy" decoding="async" style="max-width: 100%; height: auto; border-radius: 0.5rem; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);">
-  <p style="text-align: center; font-size: 0.875rem; color: #999; margin-top: 1rem;"><em>Figure: An envisioned workflow for future software development with agentic AI.</em></p>
+<div class="page-header">
+  <h1>Agentic AI based Software of the future: from Scale to Trust</h1>
+  <p>NRF Investigator funded by the National Research Foundation, Singapore (2026-31)</p>
 </div>
+
+<figure class="figure">
+  <img src="/assets/images/agent_workflow_diagram.png" alt="Agent Future Workflow" width="1600" height="802" loading="lazy" decoding="async">
+  <figcaption>Figure: An envisioned workflow for future software development with agentic AI.</figcaption>
+</figure>
 
 ## Overview
 

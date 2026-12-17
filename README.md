@@ -153,7 +153,12 @@ Edit `_includes/header.html`.
 
 ### Edit the homepage carousel
 
-Edit `_includes/carousel.html`.
+Edit `_includes/carousel.html`. Each slide is one `<a class="carousel-slide">` block.
+Copy an existing slide to add a new one. Only the first slide uses `src=`; the
+others use `data-src=` so they load after the rest of the page. Keep slide images
+under about 1600 px wide.
+
+Site-wide colours, fonts and spacing are in `assets/css/style.css`.
 
 ---
 
@@ -190,6 +195,10 @@ _layouts/
 ```
 
 ## Adding images
+
+Please resize photos before uploading: around 400 px for headshots and at most
+1600 px wide for other pictures. Large originals straight from a camera or phone
+make the site slow to load.
 
 Upload images via GitHub into the appropriate folder:
 - Team member photos go in `people/`
