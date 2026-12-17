@@ -98,6 +98,34 @@ content:
         label: Link (optional)
         type: string
 
+  - name: highlights
+    label: Home page highlights
+    type: file
+    path: _data/highlights.yml
+    list: true
+    description: "Cards in the Highlights section of the home page, in this order. Four cards fit in one row. Use a wide picture (16:9, about 800 x 450 px)."
+    fields:
+      - name: type
+        label: Kind
+        type: select
+        required: true
+        options:
+          values: [Video, Project, Paper, Press, Talk, Event, News]
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: image
+        label: Picture
+        type: image
+        required: true
+        options:
+          media: images
+      - name: link
+        label: Link
+        type: string
+        required: true
+
   - name: research
     label: Research projects
     type: file

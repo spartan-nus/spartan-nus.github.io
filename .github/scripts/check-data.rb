@@ -9,7 +9,9 @@ REQUIRED = {
   "_data/events.yml" => %w[date title description],
   "_data/publications.yml" => %w[venue title authors where],
   "_data/research.yml" => %w[title description link],
+  "_data/highlights.yml" => %w[type title image link],
 }
+IMAGE_FIELDS = { "_data/highlights.yml" => "image" }
 PEOPLE_FILE = "_data/people.yml"
 PEOPLE_SECTIONS = %w[pi collaborators team alumni]
 
@@ -81,6 +83,9 @@ REQUIRED.each do |file, keys|
     end
     keys.each { |k| error(file, "#{label(item, i)} is missing \"#{k}\"") if blank?(item[k]) }
     check_link(file, item, i, "link")
+    if (field = IMAGE_FIELDS[file]) && !blank?(item[field]) && !File.exist?(File.join(".", item[field].to_s))
+      error(file, "#{label(item, i)}: picture #{item[field]} was not found. Upload it first.")
+    end
   end
 end
 
