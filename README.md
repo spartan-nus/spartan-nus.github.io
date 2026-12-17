@@ -154,9 +154,9 @@ Edit `_includes/header.html`.
 ### Edit the home page highlights
 
 The four picture cards on the home page come from `_data/highlights.yml`
-(or **Home page highlights** in Pages CMS). Each card has a kind (Video,
-Paper, ...), a title, a picture and a link. Use wide pictures, about 800 x 450 px.
-The "Latest news" section shows the first three items of `_data/news.yml`
+(or **Home page highlights** in Pages CMS). Each card has a title, an optional
+second line, a picture and a link. Use wide pictures, about 800 x 450 px.
+The "Recent News" section shows the first three items of `_data/news.yml`
 automatically.
 
 Site-wide colours, fonts and spacing are in `assets/css/style.css`.

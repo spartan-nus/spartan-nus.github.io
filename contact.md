@@ -5,7 +5,7 @@ permalink: /contact/
 ---
 
 <div class="page-header">
-  <h1>Contact</h1>
+  <h1>Contact Us</h1>
 </div>
 
 **Principal Investigator:** Abhik Roychoudhury ([abhik@nus.edu.sg](mailto:abhik@nus.edu.sg))

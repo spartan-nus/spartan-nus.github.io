@@ -5,8 +5,7 @@ permalink: /research/
 ---
 
 <div class="page-header">
-  <h1>Upcoming Efforts</h1>
-  <p>Research projects we are starting or planning.</p>
+  <h1>Research Projects</h1>
 </div>
 
 <div class="card-grid">

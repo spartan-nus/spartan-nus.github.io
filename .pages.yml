@@ -105,16 +105,13 @@ content:
     list: true
     description: "Cards in the Highlights section of the home page, in this order. Four cards fit in one row. Use a wide picture (16:9, about 800 x 450 px)."
     fields:
-      - name: type
-        label: Kind
-        type: select
-        required: true
-        options:
-          values: [Video, Project, Paper, Press, Talk, Event, News]
       - name: title
         label: Title
         type: string
         required: true
+      - name: subtitle
+        label: Second line (optional)
+        type: string
       - name: image
         label: Picture
         type: image

@@ -9,7 +9,7 @@ REQUIRED = {
   "_data/events.yml" => %w[date title description],
   "_data/publications.yml" => %w[venue title authors where],
   "_data/research.yml" => %w[title description link],
-  "_data/highlights.yml" => %w[type title image link],
+  "_data/highlights.yml" => %w[title image link],
 }
 IMAGE_FIELDS = { "_data/highlights.yml" => "image" }
 PEOPLE_FILE = "_data/people.yml"
