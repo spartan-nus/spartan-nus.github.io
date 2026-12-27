@@ -1,9 +1,9 @@
-- title: "AutoCodeRover, AI Agent for Software (Commercial product launched)"
-  description: "Being integrated in Production with SonarQube Static Analyzer"
+- title: "AutoCodeRover, AI Agent for Software (Spinoff acquisition)"
+  description: "Commercial product launched May 2026 for SonarQube enterprise users"
   link: "https://www.sonarsource.com/company/press-releases/sonar-globally-launches-sonarqube-remediation-agent-at-atxsummit/"
 
-- title: "AI for Program Reasoning (NRF AI for Science)"
-  description: "Use AI agents for specification inference in software verification"
+- title: "AI for Program Reasoning (jointly with Imperial College)"
+  description: "NRF AI for Science Project 2026-30"
   link: "https://ai4pr.github.io"
 
 - title: "GreyZone: Agentic Application Threats"
